@@ -11,7 +11,8 @@ export class Dom implements OnInit {
   ngOnInit(): void {
     this.ex1();
     this.ex2();
-    this.ex5()
+    this.ex5();
+    this.ex7();
     yellowSubmarine('titulo1');
     changeSize('tabla1', '400px', '200px');
     countWords();
@@ -33,5 +34,9 @@ export class Dom implements OnInit {
     if (elements.length > 0) {
       elements[0].classList.add('llista-destacada');
     }
+  };
+  ex7 = () => {
+    var docImg = document.getElementById('exercici7')!;
+    docImg.innerHTML = '<img src="imatge.png" width="150px">';
   };
 }
