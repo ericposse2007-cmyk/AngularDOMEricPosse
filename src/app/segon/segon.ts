@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { Text } from '../serveis/text';
 
 @Component({
@@ -8,7 +8,7 @@ import { Text } from '../serveis/text';
   styleUrl: './segon.css',
 })
 export class Segon {
+  @Input() textInput: string = '';
+
   constructor(public servei: Text) {}
 }
-
-
