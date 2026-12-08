@@ -7,3 +7,8 @@ export function changeSize(id: string, ancho: string, alto: string) {
   tabla.style.width = ancho;
   tabla.style.height = alto;
 }
+export function countWords() {
+  let text = document.getElementById("lorem")!.innerHTML;
+  let paraules = text.split(" ");
+  alert(paraules.length + " paraules");
+}
